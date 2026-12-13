@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=Manula%20Chandupa&fontColor=e0e0ff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20IT%20Undergraduate%20at%20UWU&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=Manula%20Chandupa&fontColor=e0e0ff&fontSize=52&fontAlignY=38&desc=Agile%20Delivery%2C%20Sprint%20Coordination%20%26%20Technical%20Alignment&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/manula-chandupa-4049862ba" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:iit22011@std.uwu.ac.lk">
+  <a href="mailto:manuchandim22@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Sri%20Lanka%20🇱🇰-blue?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Internships-22c55e?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20PM%20Internships-22c55e?style=flat-square" alt="Status" />
   <img src="https://komarev.com/ghpvc/?username=chandhim&style=flat-square&color=7c3aed&label=Profile+Views" alt="Profile Views" />
 </p>
 
@@ -18,14 +18,14 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/user.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/user.svg?color=%237c3aed" width="20" height="20" align="center" /></picture> Hi, I'm Manula
 
-I'm an **Information Technology undergraduate** at **Uva Wellassa University of Sri Lanka** 🇱🇰. I enjoy turning ideas into working software, from clean user interfaces to the backend logic and databases behind them, and I learn best by building real projects.
+I'm a **BSc (Hons) Industrial Information Technology undergraduate** at **Uva Wellassa University of Sri Lanka** 🇱🇰 with industry experience as a **Software Engineer Intern** at **KyndexLab**. I use hands-on software development experience to bridge technical teams and business goals, translate requirements accurately, and surface delivery blockers early.
 
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Studying **Information Technology** at **Uva Wellassa University of Sri Lanka**
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/laptop.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/laptop.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Working on **university and personal projects**: web apps, APIs and system design exercises
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/layers.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Learning **full-stack development**, **cloud basics** and writing cleaner, testable code
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/lightbulb.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Interested in **web development**, **software architecture** and **developer tools**
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/handshake.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/handshake.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Open to **internships**, **collaborations** and **open-source contributions**
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/mail.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Reach me on **[LinkedIn](https://www.linkedin.com/in/manula-chandupa-4049862ba)** or via **[Email](mailto:iit22011@std.uwu.ac.lk)**
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Reading for a **BSc (Hons) in Industrial Information Technology** at **Uva Wellassa University** (GPA: 3.41/4.00)
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/laptop.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/laptop.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Currently a **Software Engineer Intern** at **KyndexLab** — translating requirements into scoped Agile tasks and bridging dev & QA coordination
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/layers.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Skilled in **Agile & Scrum delivery**, **sprint coordination**, **RAG status reporting**, and full-stack development using **Jira Cloud**, **Trello**, and **GitHub**
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/lightbulb.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Serving as **Head of Public Visibility** at **IEEE IAS, UWU** and **Design & Evaluation Lead** for **Household Containment Guard** (Smart-Home AI Security research)
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/handshake.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/handshake.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Seeking a **Project Management Intern** role — certified in **Atlassian Agile PM**, **Microsoft & LinkedIn PM**, and **GitHub**
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/mail.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> &nbsp;Reach me on **[LinkedIn](https://www.linkedin.com/in/manula-chandupa-4049862ba)** or via **[Email](mailto:manuchandim22@gmail.com)**
 
 ---
 
@@ -33,10 +33,10 @@ I'm an **Information Technology undergraduate** at **Uva Wellassa University of 
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :---: |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/armchair.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/armchair.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[LIMATA](https://github.com/chandhim/LIMATA-One-Click-Furniture-Store)** | AI-assisted furniture e-commerce platform with 3D/AR visualization, YOLOv8 object detection, and MiDaS depth estimation. | `Python` `TypeScript` `YOLOv8` `3D/AR` | [Repository](https://github.com/chandhim/LIMATA-One-Click-Furniture-Store) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/briefcase.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/briefcase.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[UniWiz](https://github.com/chandhim/UniWiz_Parttime)** | Dedicated university part-time job portal connecting university students with campus and flexible local jobs. | `PHP` `JavaScript` `PostgreSQL` `Docker` | [Repository](https://github.com/chandhim/UniWiz_Parttime) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/shield-alert.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/shield-alert.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[FraudX](https://github.com/chandhim/FraudX)** | Credit card fraud detection system utilizing machine learning classifiers trained on transaction behaviors. | `Python` `Scikit-Learn` `Jupyter` | [Repository](https://github.com/chandhim/FraudX) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/gauge.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/gauge.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[SprintPulse](https://github.com/chandhim/sprintpulse)** | Privacy-first Chrome extension turning Jira Cloud & Trello sprints into one-click executive RAG status reports. | `JavaScript` `Chrome Extensions` `CSS` | [Repository](https://github.com/chandhim/sprintpulse) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/armchair.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/armchair.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[LIMATA](https://github.com/chandhim/LIMATA-One-Click-Furniture-Store)** | Lead Coordinator & Developer — 3D/AR & AI furniture e-commerce monorepo with atomic PayHere/COD checkout, real-time Socket.IO chat, and YOLOv8n/MiDaS/Gemini room analysis. | `Next.js` `Express` `FastAPI` `PostgreSQL` `Prisma` | [Repository](https://github.com/chandhim/LIMATA-One-Click-Furniture-Store) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/briefcase.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/briefcase.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[UniWiz](https://github.com/chandhim/UniWiz)** | Project Coordinator & Co-Developer — University part-time job portal managing student, employer, and admin workflows, real-time messaging, QA, and Stripe payments. | `React` `PHP` `Node.js` `Socket.IO` `PostgreSQL` | [Repository](https://github.com/chandhim/UniWiz) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/shield-alert.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/shield-alert.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[FraudX](https://github.com/chandhim/FraudX-ML)** | Credit card fraud detection system utilizing machine learning classifiers trained on transaction behaviors. | `Python` `Scikit-Learn` `Jupyter` | [Repository](https://github.com/chandhim/FraudX-ML) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/gauge.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/gauge.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[SprintPulse](https://github.com/chandhim/sprintpulse)** | Creator & Product Lead — Privacy-first Chrome Side Panel extension converting live Jira Cloud & Trello boards into one-click RAG status reports with configurable risk rules and dual Executive/Team views. | `JavaScript` `Chrome Extensions` `Jira Cloud` `Trello` | [Repository](https://github.com/chandhim/sprintpulse) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/shopping-cart.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%237c3aed" width="16" height="16" align="center" /></picture> **[POS System](https://github.com/chandhim/POS)** | Retail Point of Sale software engineered for quick billing, stock control, and comprehensive checkout flows. | `TypeScript` `Node.js` `PostgreSQL` | [Repository](https://github.com/chandhim/POS) |
 
 ---
@@ -85,8 +85,8 @@ I'm an **Information Technology undergraduate** at **Uva Wellassa University of 
 ---
 
 <p align="center">
-  <b>Let's build something great together!</b><br/>
-  Feel free to reach out for collaborations, project opportunities, or a quick tech discussion.
+  <b>Let's build and deliver great products together!</b><br/>
+  Open to Project Management Internships, Agile delivery collaborations, and technical discussions.
 </p>
 
 <p align="center">
@@ -94,7 +94,7 @@ I'm an **Information Technology undergraduate** at **Uva Wellassa University of 
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:iit22011@std.uwu.ac.lk">
+  <a href="mailto:manuchandim22@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
