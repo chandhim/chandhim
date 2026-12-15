@@ -375,7 +375,7 @@ def stats_svg(stats, theme):
 def lucide(name, size=14):
     dark = f"https://api.iconify.design/lucide/{name}.svg?color=%23a78bfa"
     light = f"https://api.iconify.design/lucide/{name}.svg?color=%237c3aed"
-    return f'<picture><source media="(prefers-color-scheme: dark)" srcset="{dark}" /><img src="{light}" width="{size}" height="{size}" align="center" /></picture>'
+    return f'<picture><source media="(prefers-color-scheme: dark)" srcset="{dark}" /><img src="{light}" width="{size}" height="{size}" align="absmiddle" /></picture>'
 
 def activity_md(events):
     lines, seen = [], set()
