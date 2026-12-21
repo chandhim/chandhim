@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/manula-chandupa-4049862ba" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:manuchandim22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Sri%20Lanka-blue?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20PM%20Internships-22c55e?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-22c55e?style=flat-square" alt="Status" />
   <img src="https://komarev.com/ghpvc/?username=chandhim&style=flat-square&color=7c3aed&label=Profile+Views" alt="Profile Views" />
 </p>
 
@@ -17,10 +17,9 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/user.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/user.svg?color=%237c3aed" width="20" height="20" align="absmiddle" /></picture> Hi, I'm Manula
 
-I'm a **BSc (Hons) Industrial Information Technology undergraduate** at **Uva Wellassa University of Sri Lanka** 🇱🇰 with industry experience as a **Software Engineer Intern** at **KyndexLab**. I use hands-on software development experience to bridge technical teams and business goals, translate requirements accurately, and surface delivery blockers early.
+I'm a **BSc (Hons) Industrial Information Technology undergraduate** at **Uva Wellassa University of Sri Lanka** 🇱🇰.
 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/layers.svg?color=%237c3aed" width="16" height="16" align="absmiddle" /></picture> &nbsp;Skilled in **Agile & Scrum delivery**, **sprint coordination**, **RAG status reporting**, and full-stack development using **Jira Cloud**, **Trello**, and **GitHub**
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/lightbulb.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%237c3aed" width="16" height="16" align="absmiddle" /></picture> &nbsp;Serving as **Head of Public Visibility** at **IEEE IAS, UWU** and **Design & Evaluation Lead** for **Household Containment Guard** (Smart-Home AI Security research)
 
 ---
 
