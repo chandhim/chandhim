@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=Manula%20Chandupa&fontColor=e0e0ff&fontSize=52&fontAlignY=38&desc=Agile%20Delivery%2C%20Sprint%20Coordination%20and%20Technical%20Alignment&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
+    <img src="./assets/hero-light.png" width="100%" alt="ASCII-art landscape: layered hill-country ridges fading into mist under a rising sun, drawn entirely in text characters" />
+  </picture>
 </p>
 
 <p align="center">
@@ -16,8 +19,6 @@
 
 I'm a **BSc (Hons) Industrial Information Technology undergraduate** at **Uva Wellassa University of Sri Lanka** 🇱🇰 with industry experience as a **Software Engineer Intern** at **KyndexLab**. I use hands-on software development experience to bridge technical teams and business goals, translate requirements accurately, and surface delivery blockers early.
 
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%237c3aed" width="16" height="16" align="absmiddle" /></picture> &nbsp;Reading for a **BSc (Hons) in Industrial Information Technology** at **Uva Wellassa University**
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/laptop.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/laptop.svg?color=%237c3aed" width="16" height="16" align="absmiddle" /></picture> &nbsp;Currently a **Software Engineer Intern** at **KyndexLab**
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/layers.svg?color=%237c3aed" width="16" height="16" align="absmiddle" /></picture> &nbsp;Skilled in **Agile & Scrum delivery**, **sprint coordination**, **RAG status reporting**, and full-stack development using **Jira Cloud**, **Trello**, and **GitHub**
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/lightbulb.svg?color=%23a78bfa" /><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%237c3aed" width="16" height="16" align="absmiddle" /></picture> &nbsp;Serving as **Head of Public Visibility** at **IEEE IAS, UWU** and **Design & Evaluation Lead** for **Household Containment Guard** (Smart-Home AI Security research)
 
@@ -79,14 +80,5 @@ I'm a **BSc (Hons) Industrial Information Technology undergraduate** at **Uva We
 ---
 
 <p align="center">
-  <b>Let's build and deliver great products together!</b><br/>
-  Open to Project Management Internships, Agile delivery collaborations, and technical discussions.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/manula-chandupa-4049862ba" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:manuchandim22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  &nbsp;
-  <a href="https://github.com/chandhim"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <b>Let's build and deliver great products together!</b>
 </p>
